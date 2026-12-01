@@ -1,0 +1,7379 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "bom-ref": "compiler-rt-publisher-root-notices",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/emscripten-core/emscripten"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "LicenseRef-CompilerRT-Complete-Root"
+        }
+      ],
+      "name": "compiler-rt root licence and credits (Emscripten publisher-build reference)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-reference; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "Emscripten 5.0.7 source reference"
+    },
+    {
+      "bom-ref": "cytoscape-bezier-easing",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/gre/bezier-easing"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Bezier easing helper credited to Gaetan Renaudeau (via Cytoscape/Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "type": "library",
+      "version": "Cytoscape 3.34.0; licensed reference v2.0.3"
+    },
+    {
+      "bom-ref": "cytoscape-framer-spring",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/koenbok/Framer"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Koen Bok Framer spring helper (via Cytoscape/Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "matching licensed reference; original adaptation revision unspecified"
+        }
+      ],
+      "type": "library",
+      "version": "Matching Framer 3.0.0 MIT reference; original adaptation unspecified"
+    },
+    {
+      "bom-ref": "cytoscape-jquery-events",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jquery/jquery"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "jQuery-derived event object (via Cytoscape/Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "type": "library",
+      "version": "Cytoscape 3.34.0; licensed reference jQuery 1.11.0"
+    },
+    {
+      "bom-ref": "cytoscape-thenable",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/rse/thenable"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Ralf S. Engelschall Thenable (via Cytoscape/Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "credited-version; original adaptation revision unspecified"
+        }
+      ],
+      "type": "library",
+      "version": "Thenable/1.0.7 credited adaptation"
+    },
+    {
+      "bom-ref": "cytoscape-velocity-spring",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/julianshapiro/velocity"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Velocity spring generator contribution credited through Cytoscape/Mermaid",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "matching historical generator fragment; exact copying event unspecified"
+        }
+      ],
+      "type": "library",
+      "version": "Matching historical Velocity 1.2.2 reference; adaptation origin unspecified"
+    },
+    {
+      "bom-ref": "cytoscape-via-mermaid",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/cytoscape/cytoscape.js"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Cytoscape own-code notice (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:npm/cytoscape@3.34.0",
+      "type": "library",
+      "version": "3.34.0"
+    },
+    {
+      "bom-ref": "cytoscape-wicg-passive",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/WICG/EventListenerOptions"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "W3C-20150513"
+        }
+      ],
+      "name": "WICG EventListenerOptions feature probe via Cytoscape",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "2015 licence; pinned explainer"
+    },
+    {
+      "bom-ref": "d2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/terrastruct/d2"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c8e1145d27880986c1038cdd7b9c98fab39eb358cb223bf31f041f39b63bcce3"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MPL-2.0"
+        }
+      ],
+      "name": "D2 (@terrastruct/d2)",
+      "pedigree": {
+        "notes": "The trailing ES-module export is replaced with window.D2=lw; the Brotli-compressed WASM literal was replaced by a controlled Go build with a lossless WOFF wrap of official Liberation Mono 2.00.5; the exact WASM bytes are now split into a bundled resource and loaded through a restricted WebKit scheme. A separate native Go archive from the same pinned D2/Chroma inputs is statically linked only into the Quick Look worker for bounded static SVG. See NOTICE.txt, compliance/evidence/d2-font-replacement/, compliance/evidence/d2-runtime-resource/ and compliance/evidence/d2-native-quicklook/. The browser and native Go builds also rename five Adobe-derived diagram font faces and preserve their glyph, metrics, copyright and OFL data. Both renderers use the controlled ELK Java-to-JavaScript build and matching synchronous D2 adapter. The browser changes only the two layout literals and loader guard at that step. The current browser and native builds also replace the old Bézier geometry routines and rename the remaining three Adobe sources used for SVG subsets. Original full font fallbacks remain pinned."
+      },
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "vendored-bundle"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "review-required"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        },
+        {
+          "name": "mostlytext:file-count",
+          "value": "6"
+        }
+      ],
+      "purl": "pkg:npm/%40terrastruct/d2@0.1.33",
+      "type": "library",
+      "version": "0.1.33"
+    },
+    {
+      "bom-ref": "d2-build-github.com-alecthomas-chroma-v2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/alecthomas/chroma/v2"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "github.com/alecthomas/chroma/v2 (D2 publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input v2.14.0"
+    },
+    {
+      "bom-ref": "d2-build-github.com-andybalholm-brotli",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/andybalholm/brotli"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "github.com/andybalholm/brotli (D2 publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input v1.2.0"
+    },
+    {
+      "bom-ref": "d2-build-github.com-andybalholm-cascadia",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/andybalholm/cascadia"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "github.com/andybalholm/cascadia (D2 publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input v1.3.2"
+    },
+    {
+      "bom-ref": "d2-build-github.com-dlclark-regexp2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/dlclark/regexp2"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "github.com/dlclark/regexp2 (D2 publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input v1.11.4"
+    },
+    {
+      "bom-ref": "d2-build-github.com-golang-freetype",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/golang/freetype"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "FTL"
+        }
+      ],
+      "name": "github.com/golang/freetype (D2 publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input v0.0.0-20170609003504-e2365dfdc4a0"
+    },
+    {
+      "bom-ref": "d2-build-github.com-lucasb-eyer-go-colorful",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/lucasb-eyer/go-colorful"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "github.com/lucasb-eyer/go-colorful (D2 publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input v1.2.0"
+    },
+    {
+      "bom-ref": "d2-build-github.com-mazznoer-csscolorparser",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mazznoer/csscolorparser"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "github.com/mazznoer/csscolorparser (D2 publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input v0.1.5"
+    },
+    {
+      "bom-ref": "d2-build-github.com-puerkitobio-goquery",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/PuerkitoBio/goquery"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "github.com/PuerkitoBio/goquery (D2 publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input v1.10.0"
+    },
+    {
+      "bom-ref": "d2-build-github.com-rivo-uniseg",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/rivo/uniseg"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "github.com/rivo/uniseg (D2 publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input v0.4.7"
+    },
+    {
+      "bom-ref": "d2-build-github.com-yuin-goldmark",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/yuin/goldmark"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "github.com/yuin/goldmark (D2 publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input v1.7.4"
+    },
+    {
+      "bom-ref": "d2-build-golang.org-x-exp",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://golang.org/x/exp"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "golang.org/x/exp (D2 publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input v0.0.0-20240909161429-701f63a606c0"
+    },
+    {
+      "bom-ref": "d2-build-golang.org-x-image",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://golang.org/x/image"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "golang.org/x/image (D2 publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input v0.20.0"
+    },
+    {
+      "bom-ref": "d2-build-golang.org-x-net",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://golang.org/x/net"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "golang.org/x/net (D2 publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input v0.35.0"
+    },
+    {
+      "bom-ref": "d2-build-golang.org-x-text",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://golang.org/x/text"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "golang.org/x/text (D2 publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input v0.22.0"
+    },
+    {
+      "bom-ref": "d2-build-golang.org-x-xerrors",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://golang.org/x/xerrors"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "golang.org/x/xerrors (D2 publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input v0.0.0-20240903120638-7835f813f4da"
+    },
+    {
+      "bom-ref": "d2-build-oss.terrastruct.com-util-go",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://oss.terrastruct.com/util-go"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "oss.terrastruct.com/util-go (D2 publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input v0.0.0-20250213174338-243d8661088a"
+    },
+    {
+      "bom-ref": "d2-elk-emf",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-emf/org.eclipse.emf"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "EPL-1.0 AND Apache-1.1"
+        }
+      ],
+      "name": "Eclipse Modeling Framework client code in D2 ELK",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "2.12.4"
+    },
+    {
+      "bom-ref": "d2-elk-guava",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/google/guava"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "name": "Guava client code in D2 ELK",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "27.1-jre"
+    },
+    {
+      "bom-ref": "d2-elk-gwt-locale-data",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/unicode-org/cldr"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Unicode-DFS-2016"
+        }
+      ],
+      "name": "Unicode locale data generated into the GWT layout worker",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "CLDR 32.0.1"
+    },
+    {
+      "bom-ref": "d2-elk-gwt-stacktrace",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/gwtproject/gwt"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "name": "GWT and Java emulation runtime in D2 ELK",
+      "pedigree": {
+        "notes": "The earlier D2 bundle omitted the stackTraceLimit assignment. The controlled build uses the pinned GWT generator and source."
+      },
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "GWT 2.9.0"
+    },
+    {
+      "bom-ref": "d2-elk-xbase",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/eclipse-xtext/xtext"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "EPL-1.0"
+        }
+      ],
+      "name": "Eclipse Xbase client code in D2 ELK",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "2.20.0"
+    },
+    {
+      "bom-ref": "d2-elkjs",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/kieler/elkjs"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "EPL-2.0"
+        }
+      ],
+      "name": "ELK JavaScript layout runtime embedded in D2",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "embedded"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "Reproduced generated worker with exact wrapped source correspondence in the browser payload and both native slices"
+        }
+      ],
+      "type": "library",
+      "version": "ELK 0.8.1 and elkjs 0.8.2, controlled GWT 2.9.0 build"
+    },
+    {
+      "bom-ref": "d2-faiface-pixel-text",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/faiface/pixel/blob/fd73dd5216fc15d19d39df97838f107f6a28ce04/text/text.go"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Pixel text measurement routines in D2",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "fd73dd5216fc15d19d39df97838f107f6a28ce04"
+    },
+    {
+      "bom-ref": "d2-font-fuzzy-bubbles",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/google/fonts"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "OFL-1.1"
+        }
+      ],
+      "name": "Fuzzy Bubbles (D2 diagram renderer)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "font"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "1.010, ttfautohint v1.8.3"
+    },
+    {
+      "bom-ref": "d2-font-source-code",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/adobe-fonts/source-code-pro"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "OFL-1.1"
+        }
+      ],
+      "name": "Source Code Pro (D2 diagram renderer)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "font"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "Adobe 2.038R / 1.058R / 1.018R reference"
+    },
+    {
+      "bom-ref": "d2-font-source-sans",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/adobe-fonts/source-sans"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "OFL-1.1"
+        }
+      ],
+      "name": "Source Sans Pro (D2 diagram renderer)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "font"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "Adobe font reference 2.045R / 1.095R"
+    },
+    {
+      "bom-ref": "d2-fontello-ttf2woff",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/fontello/ttf2woff/blob/1cfdbe6bb2cef1a0c168c209f664d5d1ce1322e2/ttf2woff.js"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Fontello TrueType-to-WOFF converter port in D2",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "1cfdbe6bb2cef1a0c168c209f664d5d1ce1322e2"
+    },
+    {
+      "bom-ref": "d2-go-ecgfp5-reference",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pornin/ecgfp5"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Thomas Pornin’s ecGFp5 source adaptation in Go’s P-224 routines",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "82325b965f0c4043815e513954a426ba50de903b"
+    },
+    {
+      "bom-ref": "d2-go-js-runtime",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://go.dev"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "Go JavaScript WASM runtime embedded in D2 browser loader",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "embedded"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "Byte-identical vendored source in the shipped loader; official Go source matches after noncomputed key normalization"
+        }
+      ],
+      "type": "library",
+      "version": "Go 1.24.6 BSD source reference and exact D2 vendored runtime at 581c9109"
+    },
+    {
+      "bom-ref": "d2-go-playground-colors",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/go-playground/colors"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "go-playground RGB brightness helper in D2 sources",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "8186a8f54c7eb3904494d6bd7deeb96151463e95"
+    },
+    {
+      "bom-ref": "d2-go-runtime",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://go.dev"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "Go runtime and standard library (embedded in D2 WebAssembly)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "embedded"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact publisher WASM; embedded Go version and runtime PC/element/code linkage"
+        }
+      ],
+      "type": "library",
+      "version": "go1.24.6"
+    },
+    {
+      "bom-ref": "d2-go-slog-level-handler",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/golang/go"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "Go slog LevelHandler example in D2",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "go1.24.6"
+    },
+    {
+      "bom-ref": "d2-go-snappy-matchfinder",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/google/snappy"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "Google Snappy match-skipping source in D2’s Go build inputs",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "dc05e026488865bc69313a68bcc03ef2e4ea8e83"
+    },
+    {
+      "bom-ref": "d2-go-stdlib-source-notices",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://go.dev"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "LicenseRef-Go-Standard-Library-Source-Notices"
+        }
+      ],
+      "name": "Go standard-library supplemental source-build notices",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact emission of every selected file not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "go1.24.6 selected source inputs"
+    },
+    {
+      "bom-ref": "d2-go-unicode-data",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://www.unicode.org/Public/15.0.0/ucd/"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Unicode-DFS-2016"
+        }
+      ],
+      "name": "Unicode character and locale tables selected by D2 Go builds",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "UCD 15.0.0 and CLDR 32"
+    },
+    {
+      "bom-ref": "d2-gofpdf-font-subsetting",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jung-kurt/gofpdf/blob/a2a0e7f8a28b2eabe1a32097f0071a0f715a8102/utf8fontfile.go"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "gofpdf TrueType subsetting routines in D2",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "a2a0e7f8a28b2eabe1a32097f0071a0f715a8102"
+    },
+    {
+      "bom-ref": "d2-js-brotli",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/google/brotli"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "JavaScript Brotli decoder embedded in D2 browser loader",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "embedded"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "Exact worker decoder bytes and scope-normalized emitted browser decoder match; verified Google MIT source reference"
+        }
+      ],
+      "type": "library",
+      "version": "Google Brotli 3efb30f and D2 vendored decoder at 581c9109"
+    },
+    {
+      "bom-ref": "d2-js-browser-pack",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/browser-pack/-/browser-pack-6.1.0.tgz"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Browser Pack module prelude in D2 Dagre",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "6.1.0"
+    },
+    {
+      "bom-ref": "d2-js-dagre",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/dagre/-/dagre-0.8.5.tgz"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Dagre layout in the D2 renderer",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "0.8.5"
+    },
+    {
+      "bom-ref": "d2-js-graphlib",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/graphlib/-/graphlib-2.1.8.tgz"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT AND BSD-3-Clause"
+        }
+      ],
+      "name": "Graphlib graph data structures in D2 Dagre",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "2.1.8"
+    },
+    {
+      "bom-ref": "d2-js-lodash",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/lodash/-/lodash-4.17.15.tgz"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Lodash modules in D2 Dagre",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "4.17.15"
+    },
+    {
+      "bom-ref": "d2-js-mathjax-full",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/mathjax-full/-/mathjax-full-3.2.2.tgz"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "name": "MathJax in D2 LaTeX rendering",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "3.2.2"
+    },
+    {
+      "bom-ref": "d2-js-mhchemparser",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/mhchemparser/-/mhchemparser-4.1.1.tgz"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "name": "mhchemParser chemistry notation in D2 MathJax",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "4.1.1"
+    },
+    {
+      "bom-ref": "d2-js-roughjs",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/roughjs/-/roughjs-4.0.4.tgz"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Rough.js sketch rendering in D2",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "4.0.4"
+    },
+    {
+      "bom-ref": "d2-liberation-mono",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/liberationfonts/liberation-fonts"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "OFL-1.1"
+        }
+      ],
+      "name": "Liberation Mono WOFF (embedded in D2 via Chroma)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "embedded"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "type": "library",
+      "version": "Official Liberation Mono 2.00.5 regular TTF, deterministic WOFF1 wrap via Chroma v2.14.0"
+    },
+    {
+      "bom-ref": "d2-native-github.com-dop251-goja",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/dop251/goja"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT AND BSD-3-Clause AND LicenseRef-Lucent-Permissive"
+        }
+      ],
+      "name": "github.com/dop251/goja (D2 native Quick Look attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "native Quick Look Go package closure; complete per-file source review remains open"
+        }
+      ],
+      "type": "library",
+      "version": "v0.0.0-20240927123429-241b342198c2"
+    },
+    {
+      "bom-ref": "d2-native-github.com-go-sourcemap-sourcemap",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/go-sourcemap/sourcemap"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "github.com/go-sourcemap/sourcemap (D2 native Quick Look attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "native Quick Look Go package closure; complete per-file source review remains open"
+        }
+      ],
+      "type": "library",
+      "version": "v2.1.4+incompatible"
+    },
+    {
+      "bom-ref": "d2-native-github.com-google-pprof",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/google/pprof"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "name": "github.com/google/pprof (D2 native Quick Look attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "native Quick Look Go package closure; complete per-file source review remains open"
+        }
+      ],
+      "type": "library",
+      "version": "v0.0.0-20240927180334-d43a67379298"
+    },
+    {
+      "bom-ref": "d2-native-go-amd64-memmove",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/golang/go/blob/go1.24.6/src/runtime/memmove_amd64.s"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Go x86_64 memory move routine in D2 Quick Look",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "Go 1.24.6, Darwin x86_64"
+    },
+    {
+      "bom-ref": "esbuild-mermaid-outer-runtime",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/evanw/esbuild"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "esbuild outer Mermaid runtime helpers",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "pinned-emitter-reference-with-retained-ast-match"
+        }
+      ],
+      "type": "library",
+      "version": "0.25.12 (emitted runtime only)"
+    },
+    {
+      "bom-ref": "esbuild-parser-runtime",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/evanw/esbuild"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "esbuild parser runtime helpers (reproduced parser compiler)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "signed-publisher-input-and-reproduced-parser-build"
+        }
+      ],
+      "type": "library",
+      "version": "0.25.12 (emitted runtime only)"
+    },
+    {
+      "bom-ref": "expat",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/libexpat/libexpat"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Expat (embedded in Viz.js WebAssembly)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "embedded"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/libexpat/libexpat@12cf0b1f25f026a022fe728ad8f7e3d017285b80",
+      "type": "library",
+      "version": "2.8.4"
+    },
+    {
+      "bom-ref": "graphviz-clang-compiler-headers",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/llvm/llvm-project"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0 WITH LLVM-exception"
+        }
+      ],
+      "name": "Clang resource headers in the Graphviz build",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "7b58716d96c3ae4c0c4e6f72e29b16137bb6224b"
+    },
+    {
+      "bom-ref": "graphviz-colorbrewer-palettes",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://colorbrewer2.org/"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "LicenseRef-ColorBrewer-1.1"
+        }
+      ],
+      "name": "ColorBrewer palettes in Graphviz",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "1.1"
+    },
+    {
+      "bom-ref": "graphviz-dlmalloc-public-domain-notice",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/emscripten-core/emscripten"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "LicenseRef-dlmalloc-Public-Domain"
+        }
+      ],
+      "name": "Doug Lea allocator declaration in the Graphviz WebAssembly build",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "Source bytes match the pinned Emscripten compiler image for the linked dlmalloc.o input"
+        }
+      ],
+      "type": "library",
+      "version": "dlmalloc 2.8.6 in Emscripten 263db4cf"
+    },
+    {
+      "bom-ref": "graphviz-ellipse-maisonobe",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://gitlab.com/graphviz/graphviz"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause AND EPL-2.0"
+        }
+      ],
+      "name": "Luc Maisonobe-derived ellipse routine (via Graphviz/Viz.js)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "embedded"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "type": "library",
+      "version": "Graphviz 16.0.0 source snapshot"
+    },
+    {
+      "bom-ref": "graphviz-emscripten-js-glue",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/emscripten-core/emscripten"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Emscripten JavaScript glue in Viz.js",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "5.0.7"
+    },
+    {
+      "bom-ref": "graphviz-emscripten-js-imports",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/emscripten-core/emscripten"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Emscripten JavaScript imports in Viz.js",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "5.0.7"
+    },
+    {
+      "bom-ref": "graphviz-emscripten-js-startup",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/emscripten-core/emscripten"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Emscripten JavaScript startup in Viz.js",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "5.0.7"
+    },
+    {
+      "bom-ref": "graphviz-emscripten-newer-header-candidate-notice",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/emscripten-core/emscripten"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT OR NCSA"
+        }
+      ],
+      "name": "Newer Emscripten dual-grant headers in Viz.js compiler-image candidates",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "Conservative scoped notice for fourteen candidate source headers; final retention and per-file review open"
+        }
+      ],
+      "type": "library",
+      "version": "Emscripten 263db4cf source reference"
+    },
+    {
+      "bom-ref": "graphviz-graphics-gems-root-finder",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/erich666/GraphicsGems"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Graphics-Gems"
+        }
+      ],
+      "name": "Philip J. Schneider’s Graphics Gems Bézier root-finder in Graphviz",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "Graphics Gems (1990)"
+    },
+    {
+      "bom-ref": "graphviz-llvm-libc-candidate-notice",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/emscripten-core/emscripten"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "LicenseRef-LLVMlibc-Complete-Root"
+        }
+      ],
+      "name": "LLVM libc source candidates in Viz.js compiler image",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "110 possible source files in the complete link-member basename union; exact object selection remains open"
+        }
+      ],
+      "type": "library",
+      "version": "Emscripten 263db4cf source reference"
+    },
+    {
+      "bom-ref": "graphviz-mimalloc-candidate-notice",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/emscripten-core/emscripten"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "mimalloc source candidate in Viz.js compiler image",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "possible libc.o source candidate; musl libc.c is also a basename candidate"
+        }
+      ],
+      "type": "library",
+      "version": "Emscripten 263db4cf source reference"
+    },
+    {
+      "bom-ref": "graphviz-murmurhash64a",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/aappleby/smhasher"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "LicenseRef-MurmurHash2-Public-Domain"
+        }
+      ],
+      "name": "Austin Appleby MurmurHash64A in Graphviz",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "07bb4de10a63e8cc2e1724865454eba635742383"
+    },
+    {
+      "bom-ref": "graphviz-musl-arm-math-candidate-notice",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/emscripten-core/emscripten"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Arm MIT math headers in Viz.js musl source candidates",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "Conservative scoped notice for two candidate musl math headers; final retention and per-file review open"
+        }
+      ],
+      "type": "library",
+      "version": "Emscripten 263db4cf source reference"
+    },
+    {
+      "bom-ref": "graphviz-musl-qsort-candidate-notice",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/emscripten-core/emscripten"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Valentin Ochs smoothsort source candidate via musl/Viz.js",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "possible libc.a(qsort.o) source; llvm-libc qsort.cpp is also a candidate"
+        }
+      ],
+      "type": "library",
+      "version": "Emscripten 263db4cf source reference"
+    },
+    {
+      "bom-ref": "graphviz-musl-sun-math-candidate-notices",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/emscripten-core/emscripten"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "LicenseRef-Sun-Math-Permissive"
+        }
+      ],
+      "name": "Sun Microsystems math source candidates via musl/Viz.js",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "17 possible musl math source files with seven distinct complete source-header notices"
+        }
+      ],
+      "type": "library",
+      "version": "Emscripten 263db4cf source reference"
+    },
+    {
+      "bom-ref": "graphviz-randomkit",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://gitlab.com/graphviz/graphviz"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause AND MIT"
+        }
+      ],
+      "name": "Random kit routines (via Graphviz/Viz.js)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "embedded"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "type": "library",
+      "version": "Random kit 1.3 in Graphviz 16.0.0"
+    },
+    {
+      "bom-ref": "graphviz-rbtree",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://gitlab.com/graphviz/graphviz"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "LicenseRef-Graphviz-RBTree"
+        }
+      ],
+      "name": "Graphviz red-black tree library (via Viz.js)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "embedded"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "type": "library",
+      "version": "Graphviz 16.0.0 source snapshot"
+    },
+    {
+      "bom-ref": "graphviz-taper-moskowitz",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://suberic.net/~dmm/graphics/lines/lines.html"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "LicenseRef-Moskowitz-Lines-Permission"
+        }
+      ],
+      "name": "Denis Moskowitz tapered-stroke routines in Graphviz",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "Author’s 2008 lines.ps reference"
+    },
+    {
+      "bom-ref": "graphviz-vpsc-cpl-candidate-notice",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://gitlab.com/graphviz/graphviz"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "CPL-1.0"
+        }
+      ],
+      "name": "CPL-covered VPSC source candidates via Graphviz/Viz.js",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "Conservative candidate notice for eleven pre-optimization link members and eight related headers; final retention and legal interpretation open"
+        }
+      ],
+      "type": "library",
+      "version": "Graphviz 16.0.0 source reference"
+    },
+    {
+      "bom-ref": "graphviz-w3c-iso-html4-entities",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://www.w3.org/TR/1999/REC-html401-19991224/sgml/entities.html"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "W3C-19980720 AND LicenseRef-ISO-8879-Entity-Notice"
+        }
+      ],
+      "name": "W3C HTML 4.01 and ISO SGML character entities in Graphviz",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "W3C Recommendation 24 December 1999"
+    },
+    {
+      "bom-ref": "graphviz-w3c-svg-colour-keywords",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://www.w3.org/TR/2003/REC-SVG11-20030114/types.html#ColorKeywords"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "LicenseRef-W3C-1999-Document-Notice"
+        }
+      ],
+      "name": "W3C SVG 1.1 colour keywords in Graphviz",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "W3C Recommendation 14 January 2003"
+    },
+    {
+      "bom-ref": "graphviz-wasi-api-header",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/emscripten-core/emscripten"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "CC0-1.0"
+        }
+      ],
+      "name": "WASI API header in the Emscripten Graphviz sysroot",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "263db4cffa6f9fc2ec514a70abac81362ea41849"
+    },
+    {
+      "bom-ref": "graphviz-xorg-rgb-table",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://gitlab.freedesktop.org/xorg/app/rgb"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "LicenseRef-Xorg-RGB-Complete"
+        }
+      ],
+      "name": "X.Org RGB named-colour data in Graphviz",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "2b2019cabfe5697f54fde2f95c5d00395909458f"
+    },
+    {
+      "bom-ref": "katex-react-helpers",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/KaTeX/KaTeX"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "name": "React-derived KaTeX utility helpers (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "type": "library",
+      "version": "KaTeX 0.16.47"
+    },
+    {
+      "bom-ref": "libcxx-recorded-image-root-notices",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/emscripten-core/emscripten"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "LicenseRef-Libcxx-Complete-Root"
+        }
+      ],
+      "name": "libc++ complete root licence and credits (recorded compiler image)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "recorded-image-root-texts; wasm-ld archive references; per-file/final retention independently unproved"
+        }
+      ],
+      "type": "library",
+      "version": "Emscripten 5.0.7 recorded compiler image"
+    },
+    {
+      "bom-ref": "libcxxabi-recorded-image-root-notices",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/emscripten-core/emscripten"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "LicenseRef-Libcxxabi-Complete-Root"
+        }
+      ],
+      "name": "libc++abi complete root licence and credits (recorded compiler image)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "recorded-image-root-texts; wasm-ld archive references; per-file/final retention independently unproved"
+        }
+      ],
+      "type": "library",
+      "version": "Emscripten 5.0.7 recorded compiler image"
+    },
+    {
+      "bom-ref": "libyaml",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/yaml/libyaml"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "libyaml (vendored inside Yams as CYaml)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "embedded"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/yaml/libyaml@2c891fc7a770e8ba2fec34fc6b545c672beb37e6",
+      "type": "library",
+      "version": "0.2.5 (Yams import 2021-03, plus Yams' 2024 nesting-depth fix)"
+    },
+    {
+      "bom-ref": "mermaid",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mermaid-js/mermaid"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f92463c647fbb2a3e38698f9bcce3cbfe2af343ca2bb646b4c31108e58c33a08"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Mermaid",
+      "pedigree": {
+        "notes": "Offline source splices replace both layout-base seed generators, the Rough.js flatness helper, and the Cytoscape rounded-corner implementation. The Gantt renderer now uses a first-party ordered section-name deduplicator. The HSL colour conversion uses the CSS Color 4 ramp. YAML errors use the native Error constructor and the existing YAML-specific formatting."
+      },
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "vendored-bundle"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "pinned npm base with verified source replacements"
+        },
+        {
+          "name": "mostlytext:file-count",
+          "value": "1"
+        }
+      ],
+      "purl": "pkg:npm/mermaid@11.17.2",
+      "type": "library",
+      "version": "11.17.2"
+    },
+    {
+      "bom-ref": "mermaid-babel-6-runtime",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/babel/babel"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Babel 6 generated JavaScript helpers in Mermaid",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "6.24.1 (emitted runtime only)"
+    },
+    {
+      "bom-ref": "mermaid-babel-7-runtime",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/babel/babel"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Babel 7 generated JavaScript helpers in Mermaid",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "7.29.2 (emitted runtime only)"
+    },
+    {
+      "bom-ref": "mermaid-cytoscape-gl-matrix",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/toji/gl-matrix"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "gl-matrix 3.4.3 in Cytoscape",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "3.4.3"
+    },
+    {
+      "bom-ref": "mermaid-cytoscape-heap",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/qiao/heap.js"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Heap 0.2.7 in Cytoscape",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "0.2.7"
+    },
+    {
+      "bom-ref": "mermaid-cytoscape-lodash-commonjs",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/lodash/lodash"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Lodash CommonJS 4.18.1 in Cytoscape",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "4.18.1"
+    },
+    {
+      "bom-ref": "mermaid-cytoscape-webpack-runtime",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/webpack/webpack"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Webpack bootstrap code in Mermaid Cytoscape prebundles",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "2.7.0 and 5.37.0 verified emitter references"
+    },
+    {
+      "bom-ref": "mermaid-heap-python-port",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/python/cpython"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Python-2.0"
+        }
+      ],
+      "name": "CPython heapq and bisect fragments in Heap.js",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "historical 2.7.2 reference"
+    },
+    {
+      "bom-ref": "mermaid-intersection-graphics-gems",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/erich666/GraphicsGems"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Graphics-Gems"
+        }
+      ],
+      "name": "Graphics Gems II line intersection via Dagre and Mermaid",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "Graphics Gems II"
+    },
+    {
+      "bom-ref": "mermaid-jamajs-svd",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/dragonfly-ai/JamaJS"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "name": "JamaJS singular value decomposition and hypot adaptation (via layout-base/Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "explicitly credited adaptation; exact historical copy revision unspecified"
+        }
+      ],
+      "type": "library",
+      "version": "layout-base 2.0.1 adaptation; JamaJS source reference 6d24a590"
+    },
+    {
+      "bom-ref": "mermaid-jison-lex-runtime",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/zaach/jison-lex"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "jison-lex generated lexer runtime",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "0.3.4 (emitted runtime only)"
+    },
+    {
+      "bom-ref": "mermaid-jison-runtime",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/zaach/jison"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Jison generated parser runtime",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "0.4.18 (emitted runtime only)"
+    },
+    {
+      "bom-ref": "mermaid-package-braintree-sanitize-url-7.1.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/@braintree%2Fsanitize-url/7.1.2"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "@braintree/sanitize-url (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/%40braintree/sanitize-url@7.1.2",
+      "type": "library",
+      "version": "7.1.2"
+    },
+    {
+      "bom-ref": "mermaid-package-chevrotain-11.1.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/chevrotain/11.1.2"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "name": "chevrotain (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/chevrotain@11.1.2",
+      "type": "library",
+      "version": "11.1.2"
+    },
+    {
+      "bom-ref": "mermaid-package-chevrotain-allstar-0.3.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/chevrotain-allstar/0.3.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "chevrotain-allstar (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/chevrotain-allstar@0.3.1",
+      "type": "library",
+      "version": "0.3.1"
+    },
+    {
+      "bom-ref": "mermaid-package-chevrotain-gast-11.1.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/@chevrotain%2Fgast/11.1.2"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "name": "@chevrotain/gast (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/%40chevrotain/gast@11.1.2",
+      "type": "library",
+      "version": "11.1.2"
+    },
+    {
+      "bom-ref": "mermaid-package-chevrotain-regexp-to-ast-11.1.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/@chevrotain%2Fregexp-to-ast/11.1.2"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "name": "@chevrotain/regexp-to-ast (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/%40chevrotain/regexp-to-ast@11.1.2",
+      "type": "library",
+      "version": "11.1.2"
+    },
+    {
+      "bom-ref": "mermaid-package-chevrotain-utils-11.1.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/@chevrotain%2Futils/11.1.2"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "name": "@chevrotain/utils (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/%40chevrotain/utils@11.1.2",
+      "type": "library",
+      "version": "11.1.2"
+    },
+    {
+      "bom-ref": "mermaid-package-cose-base-1.0.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/cose-base/1.0.3"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "cose-base (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/cose-base@1.0.3",
+      "type": "library",
+      "version": "1.0.3"
+    },
+    {
+      "bom-ref": "mermaid-package-cose-base-2.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/cose-base/2.2.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "cose-base (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/cose-base@2.2.0",
+      "type": "library",
+      "version": "2.2.0"
+    },
+    {
+      "bom-ref": "mermaid-package-cytoscape-cose-bilkent-4.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/cytoscape-cose-bilkent/4.1.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "cytoscape-cose-bilkent (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/cytoscape-cose-bilkent@4.1.0",
+      "type": "library",
+      "version": "4.1.0"
+    },
+    {
+      "bom-ref": "mermaid-package-cytoscape-fcose-2.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/cytoscape-fcose/2.2.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "cytoscape-fcose (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/cytoscape-fcose@2.2.0",
+      "type": "library",
+      "version": "2.2.0"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-7.9.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3/7.9.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3 (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3@7.9.0",
+      "type": "library",
+      "version": "7.9.0"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-array-2.12.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-array/2.12.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "d3-array (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-array@2.12.1",
+      "type": "library",
+      "version": "2.12.1"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-array-3.2.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-array/3.2.4"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-array (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-array@3.2.4",
+      "type": "library",
+      "version": "3.2.4"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-axis-3.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-axis/3.0.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-axis (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-axis@3.0.0",
+      "type": "library",
+      "version": "3.0.0"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-brush-3.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-brush/3.0.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-brush (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-brush@3.0.0",
+      "type": "library",
+      "version": "3.0.0"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-chord-3.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-chord/3.0.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-chord (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-chord@3.0.1",
+      "type": "library",
+      "version": "3.0.1"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-color-3.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-color/3.1.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-color (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-color@3.1.0",
+      "type": "library",
+      "version": "3.1.0"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-contour-4.0.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-contour/4.0.2"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-contour (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-contour@4.0.2",
+      "type": "library",
+      "version": "4.0.2"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-delaunay-6.0.4",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-delaunay/6.0.4"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-delaunay (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-delaunay@6.0.4",
+      "type": "library",
+      "version": "6.0.4"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-dispatch-3.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-dispatch/3.0.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-dispatch (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-dispatch@3.0.1",
+      "type": "library",
+      "version": "3.0.1"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-drag-3.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-drag/3.0.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-drag (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-drag@3.0.0",
+      "type": "library",
+      "version": "3.0.0"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-dsv-3.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-dsv/3.0.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-dsv (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-dsv@3.0.1",
+      "type": "library",
+      "version": "3.0.1"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-ease-3.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-ease/3.0.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "d3-ease (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-ease@3.0.1",
+      "type": "library",
+      "version": "3.0.1"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-fetch-3.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-fetch/3.0.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-fetch (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-fetch@3.0.1",
+      "type": "library",
+      "version": "3.0.1"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-force-3.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-force/3.0.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-force (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-force@3.0.0",
+      "type": "library",
+      "version": "3.0.0"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-format-3.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-format/3.1.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-format (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-format@3.1.0",
+      "type": "library",
+      "version": "3.1.0"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-geo-3.1.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-geo/3.1.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-geo (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-geo@3.1.1",
+      "type": "library",
+      "version": "3.1.1"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-hierarchy-3.1.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-hierarchy/3.1.2"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-hierarchy (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-hierarchy@3.1.2",
+      "type": "library",
+      "version": "3.1.2"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-interpolate-3.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-interpolate/3.0.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-interpolate (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-interpolate@3.0.1",
+      "type": "library",
+      "version": "3.0.1"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-path-1.0.9",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-path/1.0.9"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "d3-path (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-path@1.0.9",
+      "type": "library",
+      "version": "1.0.9"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-path-3.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-path/3.1.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-path (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-path@3.1.0",
+      "type": "library",
+      "version": "3.1.0"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-polygon-3.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-polygon/3.0.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-polygon (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-polygon@3.0.1",
+      "type": "library",
+      "version": "3.0.1"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-quadtree-3.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-quadtree/3.0.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-quadtree (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-quadtree@3.0.1",
+      "type": "library",
+      "version": "3.0.1"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-random-3.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-random/3.0.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-random (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-random@3.0.1",
+      "type": "library",
+      "version": "3.0.1"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-sankey-0.12.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-sankey/0.12.3"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "d3-sankey (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-sankey@0.12.3",
+      "type": "library",
+      "version": "0.12.3"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-scale-4.0.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-scale/4.0.2"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-scale (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-scale@4.0.2",
+      "type": "library",
+      "version": "4.0.2"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-scale-chromatic-3.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-scale-chromatic/3.1.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-scale-chromatic (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-scale-chromatic@3.1.0",
+      "type": "library",
+      "version": "3.1.0"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-selection-3.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-selection/3.0.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-selection (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-selection@3.0.0",
+      "type": "library",
+      "version": "3.0.0"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-shape-1.3.7",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-shape/1.3.7"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "d3-shape (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-shape@1.3.7",
+      "type": "library",
+      "version": "1.3.7"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-shape-3.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-shape/3.2.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-shape (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-shape@3.2.0",
+      "type": "library",
+      "version": "3.2.0"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-time-3.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-time/3.1.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-time (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-time@3.1.0",
+      "type": "library",
+      "version": "3.1.0"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-time-format-4.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-time-format/4.1.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-time-format (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-time-format@4.1.0",
+      "type": "library",
+      "version": "4.1.0"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-timer-3.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-timer/3.0.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-timer (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-timer@3.0.1",
+      "type": "library",
+      "version": "3.0.1"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-transition-3.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-transition/3.0.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-transition (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-transition@3.0.1",
+      "type": "library",
+      "version": "3.0.1"
+    },
+    {
+      "bom-ref": "mermaid-package-d3-zoom-3.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/d3-zoom/3.0.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "d3-zoom (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/d3-zoom@3.0.0",
+      "type": "library",
+      "version": "3.0.0"
+    },
+    {
+      "bom-ref": "mermaid-package-dagre-d3-es-7.0.14",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/dagre-d3-es/7.0.14"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "dagre-d3-es (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/dagre-d3-es@7.0.14",
+      "type": "library",
+      "version": "7.0.14"
+    },
+    {
+      "bom-ref": "mermaid-package-dayjs-1.11.21",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/dayjs/1.11.21"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "dayjs (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/dayjs@1.11.21",
+      "type": "library",
+      "version": "1.11.21"
+    },
+    {
+      "bom-ref": "mermaid-package-dompurify-3.4.12",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/dompurify/3.4.12"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "name": "dompurify (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/dompurify@3.4.12",
+      "type": "library",
+      "version": "3.4.12"
+    },
+    {
+      "bom-ref": "mermaid-package-es-toolkit-1.45.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/es-toolkit/1.45.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "es-toolkit (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/es-toolkit@1.45.1",
+      "type": "library",
+      "version": "1.45.1"
+    },
+    {
+      "bom-ref": "mermaid-package-fastdom-1.0.12",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/fastdom/1.0.12"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "fastdom (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/fastdom@1.0.12",
+      "type": "library",
+      "version": "1.0.12"
+    },
+    {
+      "bom-ref": "mermaid-package-iconify-utils-3.0.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/@iconify%2Futils/3.0.2"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "@iconify/utils (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/%40iconify/utils@3.0.2",
+      "type": "library",
+      "version": "3.0.2"
+    },
+    {
+      "bom-ref": "mermaid-package-internmap-2.0.3",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/internmap/2.0.3"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "ISC"
+        }
+      ],
+      "name": "internmap (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/internmap@2.0.3",
+      "type": "library",
+      "version": "2.0.3"
+    },
+    {
+      "bom-ref": "mermaid-package-js-yaml-4.3.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/js-yaml/4.3.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "js-yaml (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/js-yaml@4.3.0",
+      "type": "library",
+      "version": "4.3.0"
+    },
+    {
+      "bom-ref": "mermaid-package-katex-0.16.47",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/katex/0.16.47"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "katex (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/katex@0.16.47",
+      "type": "library",
+      "version": "0.16.47"
+    },
+    {
+      "bom-ref": "mermaid-package-khroma-2.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/khroma/2.1.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "khroma (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/khroma@2.1.0",
+      "type": "library",
+      "version": "2.1.0"
+    },
+    {
+      "bom-ref": "mermaid-package-langium-4.2.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/langium/4.2.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "langium (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/langium@4.2.1",
+      "type": "library",
+      "version": "4.2.1"
+    },
+    {
+      "bom-ref": "mermaid-package-layout-base-1.0.2",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/layout-base/1.0.2"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "layout-base (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/layout-base@1.0.2",
+      "type": "library",
+      "version": "1.0.2"
+    },
+    {
+      "bom-ref": "mermaid-package-layout-base-2.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/layout-base/2.0.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "layout-base (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/layout-base@2.0.1",
+      "type": "library",
+      "version": "2.0.1"
+    },
+    {
+      "bom-ref": "mermaid-package-lodash-es-4.17.23",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/lodash-es/4.17.23"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "lodash-es (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/lodash-es@4.17.23",
+      "type": "library",
+      "version": "4.17.23"
+    },
+    {
+      "bom-ref": "mermaid-package-lodash-es-4.18.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/lodash-es/4.18.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "lodash-es (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/lodash-es@4.18.1",
+      "type": "library",
+      "version": "4.18.1"
+    },
+    {
+      "bom-ref": "mermaid-package-marked-16.3.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/marked/16.3.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "marked (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/marked@16.3.0",
+      "type": "library",
+      "version": "16.3.0"
+    },
+    {
+      "bom-ref": "mermaid-package-mermaid-js-parser-1.2.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/@mermaid-js%2Fparser/1.2.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "@mermaid-js/parser (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/%40mermaid-js/parser@1.2.1",
+      "type": "library",
+      "version": "1.2.1"
+    },
+    {
+      "bom-ref": "mermaid-package-path-browserify-1.0.1",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/path-browserify/1.0.1"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "path-browserify (content-matched reference via Mermaid; original version unresolved)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "content-match-only; original resolution unresolved"
+        }
+      ],
+      "type": "library",
+      "version": "original unresolved; content matches 1.0.1"
+    },
+    {
+      "bom-ref": "mermaid-package-roughjs-4.6.6",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/roughjs/4.6.6"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "roughjs (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/roughjs@4.6.6",
+      "type": "library",
+      "version": "4.6.6"
+    },
+    {
+      "bom-ref": "mermaid-package-stylis-4.3.6",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/stylis/4.3.6"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "stylis (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/stylis@4.3.6",
+      "type": "library",
+      "version": "4.3.6"
+    },
+    {
+      "bom-ref": "mermaid-package-ts-dedent-2.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/ts-dedent/2.2.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "ts-dedent (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/ts-dedent@2.2.0",
+      "type": "library",
+      "version": "2.2.0"
+    },
+    {
+      "bom-ref": "mermaid-package-upsetjs-venn.js-2.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/@upsetjs%2Fvenn.js/2.0.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "@upsetjs/venn.js (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/%40upsetjs/venn.js@2.0.0",
+      "type": "library",
+      "version": "2.0.0"
+    },
+    {
+      "bom-ref": "mermaid-package-uuid-14.0.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/uuid/14.0.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "uuid (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/uuid@14.0.0",
+      "type": "library",
+      "version": "14.0.0"
+    },
+    {
+      "bom-ref": "mermaid-package-vscode-jsonrpc-8.2.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/vscode-jsonrpc/8.2.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "vscode-jsonrpc (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/vscode-jsonrpc@8.2.0",
+      "type": "library",
+      "version": "8.2.0"
+    },
+    {
+      "bom-ref": "mermaid-package-vscode-languageserver-protocol-3.17.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/vscode-languageserver-protocol/3.17.5"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "vscode-languageserver-protocol (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/vscode-languageserver-protocol@3.17.5",
+      "type": "library",
+      "version": "3.17.5"
+    },
+    {
+      "bom-ref": "mermaid-package-vscode-languageserver-textdocument-1.0.12",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/vscode-languageserver-textdocument/1.0.12"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "vscode-languageserver-textdocument (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/vscode-languageserver-textdocument@1.0.12",
+      "type": "library",
+      "version": "1.0.12"
+    },
+    {
+      "bom-ref": "mermaid-package-vscode-languageserver-types-3.17.5",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/vscode-languageserver-types/3.17.5"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "vscode-languageserver-types (via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact-mapped-input"
+        }
+      ],
+      "purl": "pkg:npm/vscode-languageserver-types@3.17.5",
+      "type": "library",
+      "version": "3.17.5"
+    },
+    {
+      "bom-ref": "mermaid-package-vscode-uri-3.1.0",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://registry.npmjs.org/vscode-uri/3.1.0"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "vscode-uri (reproduced publisher input via Mermaid)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "signed-publisher-input-and-reproduced-parser-build"
+        }
+      ],
+      "purl": "pkg:npm/vscode-uri@3.1.0",
+      "type": "library",
+      "version": "3.1.0"
+    },
+    {
+      "bom-ref": "mermaid-rollup-commonjs-runtime",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/rollup/plugins"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Rollup CommonJS plugin runtime in Cytoscape",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": ""
+        }
+      ],
+      "type": "library",
+      "version": "28.0.2"
+    },
+    {
+      "bom-ref": "neon",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Joncallim/Neon"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "Neon",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/joncallim/neon@e0d2f7fb506e07d55133a319b04ee3e79ee013a8",
+      "type": "library",
+      "version": "e0d2f7fb"
+    },
+    {
+      "bom-ref": "nvim-treesitter-markdown-queries",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/nvim-treesitter/nvim-treesitter"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "name": "nvim-treesitter Markdown highlight queries (via tree-sitter-markdown)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "not-applicable"
+        }
+      ],
+      "type": "library",
+      "version": "2022-06 import"
+    },
+    {
+      "bom-ref": "prismjs-textual",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/PrismJS/prism"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Prism.js bundled by Textual",
+      "pedigree": {
+        "notes": "Textual concatenates the cdnjs Prism 1.29.0 default distribution, 57 npm language-component files, newline separators and its MIT-licensed generated header/token-flattening helpers. The default includes file-highlight; four default grammars are also present among the appended files. No MostlyText modification."
+      },
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm-resource"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:npm/prismjs@1.29.0",
+      "type": "library",
+      "version": "1.29.0"
+    },
+    {
+      "bom-ref": "rearrange",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/ChimeHQ/Rearrange"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "Rearrange",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "lockfile"
+        }
+      ],
+      "purl": "pkg:github/chimehq/rearrange@4de8be41dba304192e87dc0a11e0aa39e72aa2e8",
+      "type": "library",
+      "version": "2.1.1"
+    },
+    {
+      "bom-ref": "renderer-build-bison-skeleton",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://www.gnu.org/software/bison/"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "GPL-3.0-or-later WITH Bison-exception-2.2"
+        }
+      ],
+      "name": "Bison skeleton text in Graphviz source (build-reference attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-reference; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "3.8.2 in Graphviz 16.0.0 source"
+    },
+    {
+      "bom-ref": "renderer-build-emscripten",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/emscripten-core/emscripten"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT AND (MIT OR NCSA)"
+        }
+      ],
+      "name": "Emscripten and musl root notices (Viz.js publisher-build reference)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-reference; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "5.0.7 source reference"
+    },
+    {
+      "bom-ref": "rough-build-hachure-fill",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pshihn/hachure-fill"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "hachure-fill (Rough.js publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input 0.5.2"
+    },
+    {
+      "bom-ref": "rough-build-path-data-parser",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pshihn/path-data-parser"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "path-data-parser (Rough.js publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input 0.1.0"
+    },
+    {
+      "bom-ref": "rough-build-points-on-curve",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pshihn/bezier-points"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "points-on-curve (Rough.js publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input 0.2.0"
+    },
+    {
+      "bom-ref": "rough-build-points-on-path",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pshihn/points-on-path"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "points-on-path (Rough.js publisher-build attribution)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "publisher-source-build-graph; exact binary retention not independently proved"
+        }
+      ],
+      "type": "library",
+      "version": "publisher source-build input 0.2.1"
+    },
+    {
+      "bom-ref": "sparkle",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/sparkle-project/Sparkle"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "LicenseRef-Sparkle-Composite"
+        }
+      ],
+      "name": "Sparkle update framework",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/sparkle-project/sparkle@ab7d71291238df6e0492143b120c9b696a35f603",
+      "type": "library",
+      "version": "2.10.1"
+    },
+    {
+      "bom-ref": "swift-argument-parser",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/apple/swift-argument-parser"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0 WITH Swift-exception"
+        }
+      ],
+      "name": "Swift Argument Parser",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/apple/swift-argument-parser@6a52f3251125d74daf04fcbd5e6f08a75d074382",
+      "type": "library",
+      "version": "1.8.2"
+    },
+    {
+      "bom-ref": "swift-cmark",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Joncallim/swift-cmark"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-2-Clause AND MIT"
+        }
+      ],
+      "name": "swift-cmark (cmark-gfm)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "revision"
+        }
+      ],
+      "purl": "pkg:github/joncallim/swift-cmark@ff6d22e5eeacccf38a8276b27ddb9dc31ab16f5a",
+      "type": "library",
+      "version": "ff6d22e5"
+    },
+    {
+      "bom-ref": "swift-concurrency-extras",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/pointfreeco/swift-concurrency-extras"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "swift-concurrency-extras",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "lockfile"
+        }
+      ],
+      "purl": "pkg:github/pointfreeco/swift-concurrency-extras@5fa253428866f2360c3754e88537f700ed2656b5",
+      "type": "library",
+      "version": "1.4.1"
+    },
+    {
+      "bom-ref": "swift-markdown",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Joncallim/swift-markdown"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "Apache-2.0"
+        }
+      ],
+      "name": "swift-markdown",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "revision"
+        }
+      ],
+      "purl": "pkg:github/joncallim/swift-markdown@72e0f16233a46b247c115ef5e678a0671f7e64eb",
+      "type": "library",
+      "version": "72e0f162"
+    },
+    {
+      "bom-ref": "swiftsoup",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/scinfu/SwiftSoup"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "SwiftSoup",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/scinfu/swiftsoup@18b80329749eca5ea29fc50211dca5c7eff5bfec",
+      "type": "library",
+      "version": "2.13.9"
+    },
+    {
+      "bom-ref": "swifttreesitter",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Joncallim/SwiftTreeSitter"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "BSD-3-Clause"
+        }
+      ],
+      "name": "SwiftTreeSitter",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/joncallim/swifttreesitter@7cf83c59f1d7b6fdbd6ae3b0e212c9824fbf103d",
+      "type": "library",
+      "version": "7cf83c59"
+    },
+    {
+      "bom-ref": "swiftui-math",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Joncallim/swiftui-math"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "SwiftUIMath",
+      "pedigree": {
+        "notes": "Narrow child of upstream 0.1.0: preserve authored TeX comments and control-word boundaries, expose existing parser diagnostics with original-body UTF-16 cursors and required inspection limits, and reject truncated optional alignment and mismatched radical degrees safely. All fonts, licences, original tests and unrelated files are unchanged. Validated-body child adds an opaque exact-byte token, raw-body view/metrics overloads and mode/limit-aware lock-owned bounded atom/display caches that preserve automatic memory-pressure eviction. No font, licence or other renderer source changes."
+      },
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "revision"
+        }
+      ],
+      "purl": "pkg:github/joncallim/swiftui-math@2a89c2b41482988711909572d116374e47a52164",
+      "type": "library",
+      "version": "2a89c2b4"
+    },
+    {
+      "bom-ref": "swiftui-math-fonts",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/gonzalezreal/swiftui-math"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "OFL-1.1 AND LicenseRef-GUST-Font-License AND MIT"
+        }
+      ],
+      "name": "Math fonts bundled by SwiftUIMath",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm-resource"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/gonzalezreal/swiftui-math@0b5c2cfaaec8d6193db206f675048eeb5ce95f71",
+      "type": "library",
+      "version": "0.1.0"
+    },
+    {
+      "bom-ref": "textual",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Joncallim/textual"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Textual",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/joncallim/textual@4bc5a45e384b596e0c1448888c8534a6df436c57",
+      "type": "library",
+      "version": "4bc5a45e"
+    },
+    {
+      "bom-ref": "theme-daybreak",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Joncallim/macdown_2"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e5eb46dbc9b13b63d41847f0d9255c3de9bd3add7e8157e5c4472192afa71d28"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Editor theme “Daybreak”",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "data"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        },
+        {
+          "name": "mostlytext:file-count",
+          "value": "1"
+        }
+      ],
+      "type": "data",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "theme-high-contrast-dark",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Joncallim/macdown_2"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "46473a3fab271988c6bb9b199c18438d8e55b44a3ec84b54086e91a0b8321448"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Editor theme “High Contrast Dark”",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "data"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        },
+        {
+          "name": "mostlytext:file-count",
+          "value": "1"
+        }
+      ],
+      "type": "data",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "theme-high-contrast-light",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Joncallim/macdown_2"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3b27e4e656c1bd08ba9c492cd60276a2953366a5de3f405d6d79ebcc8bcdaff5"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Editor theme “High Contrast Light”",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "data"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        },
+        {
+          "name": "mostlytext:file-count",
+          "value": "1"
+        }
+      ],
+      "type": "data",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "theme-midnight",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Joncallim/macdown_2"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "601665e146a5f3043693f15ada60f7d9ce2a161dde73dc52baa5fce390bcfb3d"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Editor theme “Midnight”",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "data"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        },
+        {
+          "name": "mostlytext:file-count",
+          "value": "1"
+        }
+      ],
+      "type": "data",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "theme-paper",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Joncallim/macdown_2"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a29083bde1e85fe9c2c2f90688ae366c7fda017e71d2de97bf1ec9b545fb0351"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Editor theme “Paper”",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "data"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        },
+        {
+          "name": "mostlytext:file-count",
+          "value": "1"
+        }
+      ],
+      "type": "data",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "theme-slate",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Joncallim/macdown_2"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "91532df8b6581d2e57eb9965eaab0fb252086ee2f390b01e0ede59378070e293"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Editor theme “Slate”",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "data"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        },
+        {
+          "name": "mostlytext:file-count",
+          "value": "1"
+        }
+      ],
+      "type": "data",
+      "version": "1.0.0"
+    },
+    {
+      "bom-ref": "theme-tomorrow-dark",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/chriskempson/tomorrow-theme"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2f6debe020ccc248035b394ba5bb3c1720130c086384b9c1f1ceeb535495eb61"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Editor theme “Tomorrow Dark” (colour values)",
+      "pedigree": {
+        "notes": "Colour values re-expressed as this app's JSON theme format and mapped to tree-sitter capture names."
+      },
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "data"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        },
+        {
+          "name": "mostlytext:file-count",
+          "value": "1"
+        }
+      ],
+      "purl": "pkg:github/chriskempson/tomorrow-theme@ccf6666d888198d341b26b3a99d0bc96500ad503",
+      "type": "data",
+      "version": "n/a"
+    },
+    {
+      "bom-ref": "theme-tomorrow-light",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/primer/github-syntax-light"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2f30d40d9694a35b0aeb104a0e1431b1c718c5663cc160e6c50f1a8363315d0b"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Editor theme “GitHub Light” (legacy tomorrow-light identifier)",
+      "pedigree": {
+        "notes": "Token colours taken from GitHub Light syntax v0.4.1; chrome colours (#2d2d2d text, #6c4f6c caret, #b4d7ff selection) are local choices with no identified upstream. Display name corrected to GitHub Light; stable ID and resource filename retained for settings compatibility."
+      },
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "data"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        },
+        {
+          "name": "mostlytext:file-count",
+          "value": "1"
+        }
+      ],
+      "purl": "pkg:github/primer/github-syntax-light@9b5f41973c9d804164b52a99d3adb61c56c29d36",
+      "type": "data",
+      "version": "n/a"
+    },
+    {
+      "bom-ref": "tree-sitter",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/Joncallim/tree-sitter"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "tree-sitter (runtime)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/joncallim/tree-sitter@1884982a418525e2e251ba331da929fccd354f3f",
+      "type": "library",
+      "version": "0.25.10+mostlytext.1884982a"
+    },
+    {
+      "bom-ref": "tree-sitter-bash",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tree-sitter/tree-sitter-bash"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "tree-sitter-bash",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/tree-sitter/tree-sitter-bash@a06c2e4415e9bc0346c6b86d401879ffb44058f7",
+      "type": "library",
+      "version": "0.25.1"
+    },
+    {
+      "bom-ref": "tree-sitter-cpp",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tree-sitter/tree-sitter-cpp"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "tree-sitter-cpp",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/tree-sitter/tree-sitter-cpp@f41e1a044c8a84ea9fa8577fdd2eab92ec96de02",
+      "type": "library",
+      "version": "0.23.4"
+    },
+    {
+      "bom-ref": "tree-sitter-css",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tree-sitter/tree-sitter-css"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "tree-sitter-css",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/tree-sitter/tree-sitter-css@c0d581e32d183a536731ed6c3a72758b27e20411",
+      "type": "library",
+      "version": "0.23.2"
+    },
+    {
+      "bom-ref": "tree-sitter-html",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tree-sitter/tree-sitter-html"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "tree-sitter-html",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "lockfile"
+        }
+      ],
+      "purl": "pkg:github/tree-sitter/tree-sitter-html@5a5ca8551a179998360b4a4ca2c0f366a35acc03",
+      "type": "library",
+      "version": "0.23.2"
+    },
+    {
+      "bom-ref": "tree-sitter-javascript",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tree-sitter/tree-sitter-javascript"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "00b52ab8cc62972e3467cf8692201ee44ffdbf9fb124ee9743daa66cb2d3ae00"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "tree-sitter-javascript",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "vendored-source"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        },
+        {
+          "name": "mostlytext:file-count",
+          "value": "16"
+        }
+      ],
+      "purl": "pkg:github/tree-sitter/tree-sitter-javascript@44c892e0be055ac465d5eeddae6d3e194424e7de",
+      "type": "library",
+      "version": "0.25.0"
+    },
+    {
+      "bom-ref": "tree-sitter-json",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tree-sitter/tree-sitter-json"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "tree-sitter-json",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "lockfile"
+        }
+      ],
+      "purl": "pkg:github/tree-sitter/tree-sitter-json@ee35a6ebefcef0c5c416c0d1ccec7370cfca5a24",
+      "type": "library",
+      "version": "0.24.8"
+    },
+    {
+      "bom-ref": "tree-sitter-markdown",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tree-sitter-grammars/tree-sitter-markdown"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "38aa3421d31957111ef2cacd23b0ced088ffa144019e977f69291cc4f91f76b4"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "tree-sitter-markdown",
+      "pedigree": {
+        "notes": "Block scanner is the exact upstream PR 279 safety backport at 38dc6f5297551f070d15a33fda3da89f01863a04 (blob e8d87eec1f8f6dbddd987df43097195e8d790c78); capture names in the two highlights.scm query files are rewritten to this app's theme key space. See the package README. The manifest-only query capture-name cache integration selects SwiftTreeSitter f2163a8bc5d0f1ce76b4cead48ce0f3ade4aa9f3; generated block/inline C, scanner, queries, resource helpers and original MIT bytes remain unchanged."
+      },
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "vendored-source"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        },
+        {
+          "name": "mostlytext:file-count",
+          "value": "21"
+        }
+      ],
+      "purl": "pkg:github/tree-sitter-grammars/tree-sitter-markdown@f969cd3ae3f9fbd4e43205431d0ae286014c05b5",
+      "type": "library",
+      "version": "0.5.3"
+    },
+    {
+      "bom-ref": "tree-sitter-python",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tree-sitter/tree-sitter-python"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "tree-sitter-python",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/tree-sitter/tree-sitter-python@bffb65a8cfe4e46290331dfef0dbf0ef3679de11",
+      "type": "library",
+      "version": "0.23.6"
+    },
+    {
+      "bom-ref": "tree-sitter-ruby",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tree-sitter/tree-sitter-ruby"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "tree-sitter-ruby",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/tree-sitter/tree-sitter-ruby@71bd32fb7607035768799732addba884a37a6210",
+      "type": "library",
+      "version": "0.23.1"
+    },
+    {
+      "bom-ref": "tree-sitter-sql",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/DerekStride/tree-sitter-sql"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "1f49ecd97cf52d63edfac47331c2082527089424af6b605bf2a932e61ead58bb"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "tree-sitter-sql",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "vendored-source"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        },
+        {
+          "name": "mostlytext:file-count",
+          "value": "12"
+        }
+      ],
+      "purl": "pkg:github/derekstride/tree-sitter-sql@851e9cb257ba7c66cc8c14214a31c44d2f1e954e",
+      "type": "library",
+      "version": "0.3.11-55-g3c99273"
+    },
+    {
+      "bom-ref": "tree-sitter-swift",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/alex-pinkus/tree-sitter-swift"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "tree-sitter-swift",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/alex-pinkus/tree-sitter-swift@31d17fe7e818a2048c808b5c6fdc2dc792f4f5b5",
+      "type": "library",
+      "version": "0.7.3-with-generated-files"
+    },
+    {
+      "bom-ref": "tree-sitter-toml",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tree-sitter-grammars/tree-sitter-toml"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "tree-sitter-toml",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/tree-sitter-grammars/tree-sitter-toml@64b56832c2cffe41758f28e05c756a3a98d16f41",
+      "type": "library",
+      "version": "0.7.0"
+    },
+    {
+      "bom-ref": "tree-sitter-typescript",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tree-sitter/tree-sitter-typescript"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "tree-sitter-typescript",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/tree-sitter/tree-sitter-typescript@f975a621f4e7f532fe322e13c4f79495e0a7b2e7",
+      "type": "library",
+      "version": "0.23.2"
+    },
+    {
+      "bom-ref": "tree-sitter-xml",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tree-sitter-grammars/tree-sitter-xml"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "tree-sitter-xml",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/tree-sitter-grammars/tree-sitter-xml@4b64dd3a03ec002258d6268d712fd93716d6ab57",
+      "type": "library",
+      "version": "0.7.0"
+    },
+    {
+      "bom-ref": "tree-sitter-yaml",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/tree-sitter-grammars/tree-sitter-yaml"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "tree-sitter-yaml",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/tree-sitter-grammars/tree-sitter-yaml@b733d3f5f5005890f324333dd57e1f0badec5c87",
+      "type": "library",
+      "version": "0.7.0"
+    },
+    {
+      "bom-ref": "viz-js",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/mdaines/viz-js"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "47c88c593eeb97f9745765446965a9a6ba1650f26bfe0b2280baed245a7493b9"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT AND EPL-2.0"
+        }
+      ],
+      "name": "Viz.js (@viz-js/viz)",
+      "pedigree": {
+        "notes": "Rebuilt with an independently written external-label spatial index and rewritten Hilbert comments. The optional POV output uses Graphviz numeric colour conversion instead of the historical POV-Ray data. The entity generator uses original W3C DTD data. The pinned Viz.js wrapper, Graphviz/Expat bases, Emscripten compiler image and Node/npm inputs are preserved."
+      },
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "vendored-bundle"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        },
+        {
+          "name": "mostlytext:file-count",
+          "value": "1"
+        }
+      ],
+      "purl": "pkg:npm/%40viz-js/viz@3.30.0",
+      "type": "library",
+      "version": "3.30.0"
+    },
+    {
+      "bom-ref": "webpack-parser-runtime",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/webpack/webpack"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Webpack parser runtime helpers (matching licensed reference; emitting version unresolved)",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "attribution"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "matching-runtime-reference; original emitting version unresolved"
+        }
+      ],
+      "type": "library",
+      "version": "emitting version unresolved; reference 5.88.2"
+    },
+    {
+      "bom-ref": "yams",
+      "externalReferences": [
+        {
+          "type": "vcs",
+          "url": "https://github.com/jpsim/Yams"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT"
+        }
+      ],
+      "name": "Yams",
+      "properties": [
+        {
+          "name": "mostlytext:kind",
+          "value": "swiftpm"
+        },
+        {
+          "name": "mostlytext:provenance",
+          "value": "verified"
+        },
+        {
+          "name": "mostlytext:resolution",
+          "value": "exact"
+        }
+      ],
+      "purl": "pkg:github/jpsim/yams@a27b21e0c81c5bf42049b897a62aaf387e80f279",
+      "type": "library",
+      "version": "6.2.2"
+    }
+  ],
+  "dependencies": [
+    {
+      "dependsOn": [
+        "compiler-rt-publisher-root-notices",
+        "cytoscape-bezier-easing",
+        "cytoscape-framer-spring",
+        "cytoscape-jquery-events",
+        "cytoscape-thenable",
+        "cytoscape-velocity-spring",
+        "cytoscape-via-mermaid",
+        "cytoscape-wicg-passive",
+        "d2",
+        "d2-build-github.com-alecthomas-chroma-v2",
+        "d2-build-github.com-andybalholm-brotli",
+        "d2-build-github.com-andybalholm-cascadia",
+        "d2-build-github.com-dlclark-regexp2",
+        "d2-build-github.com-golang-freetype",
+        "d2-build-github.com-lucasb-eyer-go-colorful",
+        "d2-build-github.com-mazznoer-csscolorparser",
+        "d2-build-github.com-puerkitobio-goquery",
+        "d2-build-github.com-rivo-uniseg",
+        "d2-build-github.com-yuin-goldmark",
+        "d2-build-golang.org-x-exp",
+        "d2-build-golang.org-x-image",
+        "d2-build-golang.org-x-net",
+        "d2-build-golang.org-x-text",
+        "d2-build-golang.org-x-xerrors",
+        "d2-build-oss.terrastruct.com-util-go",
+        "d2-elk-emf",
+        "d2-elk-guava",
+        "d2-elk-gwt-locale-data",
+        "d2-elk-gwt-stacktrace",
+        "d2-elk-xbase",
+        "d2-elkjs",
+        "d2-faiface-pixel-text",
+        "d2-font-fuzzy-bubbles",
+        "d2-font-source-code",
+        "d2-font-source-sans",
+        "d2-fontello-ttf2woff",
+        "d2-go-ecgfp5-reference",
+        "d2-go-js-runtime",
+        "d2-go-playground-colors",
+        "d2-go-runtime",
+        "d2-go-slog-level-handler",
+        "d2-go-snappy-matchfinder",
+        "d2-go-stdlib-source-notices",
+        "d2-go-unicode-data",
+        "d2-gofpdf-font-subsetting",
+        "d2-js-brotli",
+        "d2-js-browser-pack",
+        "d2-js-dagre",
+        "d2-js-graphlib",
+        "d2-js-lodash",
+        "d2-js-mathjax-full",
+        "d2-js-mhchemparser",
+        "d2-js-roughjs",
+        "d2-liberation-mono",
+        "d2-native-github.com-dop251-goja",
+        "d2-native-github.com-go-sourcemap-sourcemap",
+        "d2-native-github.com-google-pprof",
+        "d2-native-go-amd64-memmove",
+        "esbuild-mermaid-outer-runtime",
+        "esbuild-parser-runtime",
+        "expat",
+        "graphviz-clang-compiler-headers",
+        "graphviz-colorbrewer-palettes",
+        "graphviz-dlmalloc-public-domain-notice",
+        "graphviz-ellipse-maisonobe",
+        "graphviz-emscripten-js-glue",
+        "graphviz-emscripten-js-imports",
+        "graphviz-emscripten-js-startup",
+        "graphviz-emscripten-newer-header-candidate-notice",
+        "graphviz-graphics-gems-root-finder",
+        "graphviz-llvm-libc-candidate-notice",
+        "graphviz-mimalloc-candidate-notice",
+        "graphviz-murmurhash64a",
+        "graphviz-musl-arm-math-candidate-notice",
+        "graphviz-musl-qsort-candidate-notice",
+        "graphviz-musl-sun-math-candidate-notices",
+        "graphviz-randomkit",
+        "graphviz-rbtree",
+        "graphviz-taper-moskowitz",
+        "graphviz-vpsc-cpl-candidate-notice",
+        "graphviz-w3c-iso-html4-entities",
+        "graphviz-w3c-svg-colour-keywords",
+        "graphviz-wasi-api-header",
+        "graphviz-xorg-rgb-table",
+        "katex-react-helpers",
+        "libcxx-recorded-image-root-notices",
+        "libcxxabi-recorded-image-root-notices",
+        "libyaml",
+        "mermaid",
+        "mermaid-babel-6-runtime",
+        "mermaid-babel-7-runtime",
+        "mermaid-cytoscape-gl-matrix",
+        "mermaid-cytoscape-heap",
+        "mermaid-cytoscape-lodash-commonjs",
+        "mermaid-cytoscape-webpack-runtime",
+        "mermaid-heap-python-port",
+        "mermaid-intersection-graphics-gems",
+        "mermaid-jamajs-svd",
+        "mermaid-jison-lex-runtime",
+        "mermaid-jison-runtime",
+        "mermaid-package-braintree-sanitize-url-7.1.2",
+        "mermaid-package-chevrotain-11.1.2",
+        "mermaid-package-chevrotain-allstar-0.3.1",
+        "mermaid-package-chevrotain-gast-11.1.2",
+        "mermaid-package-chevrotain-regexp-to-ast-11.1.2",
+        "mermaid-package-chevrotain-utils-11.1.2",
+        "mermaid-package-cose-base-1.0.3",
+        "mermaid-package-cose-base-2.2.0",
+        "mermaid-package-cytoscape-cose-bilkent-4.1.0",
+        "mermaid-package-cytoscape-fcose-2.2.0",
+        "mermaid-package-d3-7.9.0",
+        "mermaid-package-d3-array-2.12.1",
+        "mermaid-package-d3-array-3.2.4",
+        "mermaid-package-d3-axis-3.0.0",
+        "mermaid-package-d3-brush-3.0.0",
+        "mermaid-package-d3-chord-3.0.1",
+        "mermaid-package-d3-color-3.1.0",
+        "mermaid-package-d3-contour-4.0.2",
+        "mermaid-package-d3-delaunay-6.0.4",
+        "mermaid-package-d3-dispatch-3.0.1",
+        "mermaid-package-d3-drag-3.0.0",
+        "mermaid-package-d3-dsv-3.0.1",
+        "mermaid-package-d3-ease-3.0.1",
+        "mermaid-package-d3-fetch-3.0.1",
+        "mermaid-package-d3-force-3.0.0",
+        "mermaid-package-d3-format-3.1.0",
+        "mermaid-package-d3-geo-3.1.1",
+        "mermaid-package-d3-hierarchy-3.1.2",
+        "mermaid-package-d3-interpolate-3.0.1",
+        "mermaid-package-d3-path-1.0.9",
+        "mermaid-package-d3-path-3.1.0",
+        "mermaid-package-d3-polygon-3.0.1",
+        "mermaid-package-d3-quadtree-3.0.1",
+        "mermaid-package-d3-random-3.0.1",
+        "mermaid-package-d3-sankey-0.12.3",
+        "mermaid-package-d3-scale-4.0.2",
+        "mermaid-package-d3-scale-chromatic-3.1.0",
+        "mermaid-package-d3-selection-3.0.0",
+        "mermaid-package-d3-shape-1.3.7",
+        "mermaid-package-d3-shape-3.2.0",
+        "mermaid-package-d3-time-3.1.0",
+        "mermaid-package-d3-time-format-4.1.0",
+        "mermaid-package-d3-timer-3.0.1",
+        "mermaid-package-d3-transition-3.0.1",
+        "mermaid-package-d3-zoom-3.0.0",
+        "mermaid-package-dagre-d3-es-7.0.14",
+        "mermaid-package-dayjs-1.11.21",
+        "mermaid-package-dompurify-3.4.12",
+        "mermaid-package-es-toolkit-1.45.1",
+        "mermaid-package-fastdom-1.0.12",
+        "mermaid-package-iconify-utils-3.0.2",
+        "mermaid-package-internmap-2.0.3",
+        "mermaid-package-js-yaml-4.3.0",
+        "mermaid-package-katex-0.16.47",
+        "mermaid-package-khroma-2.1.0",
+        "mermaid-package-langium-4.2.1",
+        "mermaid-package-layout-base-1.0.2",
+        "mermaid-package-layout-base-2.0.1",
+        "mermaid-package-lodash-es-4.17.23",
+        "mermaid-package-lodash-es-4.18.1",
+        "mermaid-package-marked-16.3.0",
+        "mermaid-package-mermaid-js-parser-1.2.1",
+        "mermaid-package-path-browserify-1.0.1",
+        "mermaid-package-roughjs-4.6.6",
+        "mermaid-package-stylis-4.3.6",
+        "mermaid-package-ts-dedent-2.2.0",
+        "mermaid-package-upsetjs-venn.js-2.0.0",
+        "mermaid-package-uuid-14.0.0",
+        "mermaid-package-vscode-jsonrpc-8.2.0",
+        "mermaid-package-vscode-languageserver-protocol-3.17.5",
+        "mermaid-package-vscode-languageserver-textdocument-1.0.12",
+        "mermaid-package-vscode-languageserver-types-3.17.5",
+        "mermaid-package-vscode-uri-3.1.0",
+        "mermaid-rollup-commonjs-runtime",
+        "neon",
+        "nvim-treesitter-markdown-queries",
+        "prismjs-textual",
+        "rearrange",
+        "renderer-build-bison-skeleton",
+        "renderer-build-emscripten",
+        "rough-build-hachure-fill",
+        "rough-build-path-data-parser",
+        "rough-build-points-on-curve",
+        "rough-build-points-on-path",
+        "sparkle",
+        "swift-argument-parser",
+        "swift-cmark",
+        "swift-concurrency-extras",
+        "swift-markdown",
+        "swiftsoup",
+        "swifttreesitter",
+        "swiftui-math",
+        "swiftui-math-fonts",
+        "textual",
+        "theme-daybreak",
+        "theme-high-contrast-dark",
+        "theme-high-contrast-light",
+        "theme-midnight",
+        "theme-paper",
+        "theme-slate",
+        "theme-tomorrow-dark",
+        "theme-tomorrow-light",
+        "tree-sitter",
+        "tree-sitter-bash",
+        "tree-sitter-cpp",
+        "tree-sitter-css",
+        "tree-sitter-html",
+        "tree-sitter-javascript",
+        "tree-sitter-json",
+        "tree-sitter-markdown",
+        "tree-sitter-python",
+        "tree-sitter-ruby",
+        "tree-sitter-sql",
+        "tree-sitter-swift",
+        "tree-sitter-toml",
+        "tree-sitter-typescript",
+        "tree-sitter-xml",
+        "tree-sitter-yaml",
+        "viz-js",
+        "webpack-parser-runtime",
+        "yams"
+      ],
+      "ref": "product"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "bom-ref": "product",
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "name": "MostlyText",
+      "type": "application",
+      "version": "1.0.0"
+    }
+  },
+  "serialNumber": "urn:uuid:2af34393-9235-5303-8a9a-51d88e42867c",
+  "specVersion": "1.5",
+  "version": 1
+}
